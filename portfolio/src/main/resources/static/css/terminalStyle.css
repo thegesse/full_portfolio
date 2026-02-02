@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    background-color: #323437;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 18px;
+}
+
+#terminal {
+    width: 800px;
+    margin: 40px auto;
+    background-color: #323437;
+    padding: 15px;
+    font-size: 1rem;
+}
+
+#output {
+    white-space: pre-wrap;
+    margin-bottom: 8px;
+    color: white;
+    font-size: 1rem;
+}
+
+#terminal > div {
+    display: flex;
+    align-items: center;
+}
+
+#terminal span {
+    margin-right: 6px;
+}
+
+
+#terminal > div span {
+    color: #e2b714;
+    font-size: 0.9rem;
+}
+
+#input {
+    background-color: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    flex: 1;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1rem;
+    caret-color: white;
+}
+
+.prompt {
+    color: #e2b714;
+    font-size: 0.9rem;
+}
+
+.command {
+    color: white;
+    font-size: 1rem;
+}
+
+.cursor {
+    display: inline-block;
+    margin-left: 2px;
+    animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
