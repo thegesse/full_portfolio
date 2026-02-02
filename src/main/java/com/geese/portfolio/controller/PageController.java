@@ -19,4 +19,20 @@ public class PageController {
     public Command execute(@RequestParam String cmd) {
         return commandService.execute(cmd);
     }
+
+    @GetMapping("/")
+    public String home() {
+        return "home";
+    }
+
+    @GetMapping("/projects")
+    public String projects() {
+        return "projects";
+    }
+
+    @GetMapping("/about")
+    public String about() {
+        return "about";
+    }
+
 }
